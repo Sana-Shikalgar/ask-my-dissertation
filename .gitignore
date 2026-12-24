@@ -222,10 +222,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Large data files of dissertation and vectordatabase
+# Large data files for dissertation and vector database
 data/
 chroma_db/
 *.pdf
+*.docx
 
 # Other large files - used for storing models and embeddings
 *.pkl
